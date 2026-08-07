@@ -1,0 +1,12 @@
+__pycache__/
+*.onnx
+*.json
+*.wav
+.gradio
+.DS_Store
+*.pth
+*.yaml
+*.npy
+*.tar.gz
+zipvoice-onnx/
+.venv/
