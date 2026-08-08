@@ -1,0 +1,6 @@
+VoxCPM/.venv/
+VoxCPM/pretrained_models/
+VoxCPM/voxcpm.egg-info/
+VoxCPM/outputs/
+**/__pycache__/
+*.pyc
